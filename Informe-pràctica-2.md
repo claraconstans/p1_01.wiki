@@ -5,4 +5,4 @@ Quan estava fent el canvi d'estil, he investigat la utilització del rem i he ca
 
 A continuació he posat en funcionament tots els botons de sortir perquè en clicar-los retornessin al menú principal.
 
-Finalment, he tornat a utilitzar el GRID per la col·locació de les cartes centrades.##
+Finalment, he tornat a utilitzar el GRID per la col·locació de les cartes centrades.
