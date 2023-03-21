@@ -5,7 +5,12 @@ Per poder canviar el numero de cartes de la partida, s'havia d'aconseguir les da
 `options_data = JSON.parse(json);`
 `this.num_cards = options_data.cards;`
 
-Per mostrar els items de les cartes un moment
-
+Per mostrar els items de les cartes un moment, primer he canviat que quan es mostrin al principi ho facin mostrant l'item. Seguidament de que es mostrin, he fet el setTimeout amb un for per tornar a canviar la texture a "back" a les cartes actuals
+>   setTimeout(() => {
+>   		console.log("Delayed for 1 second.");
+>   		for (var i = 0; i < this.current_card.length; i++){
+>   			Vue.set(this.current_card, i, {done: false, texture: back});
+>   		}
+>   }, 1000);
 
 Cada vegada que he acabat un apartat, he tancat les issues.
