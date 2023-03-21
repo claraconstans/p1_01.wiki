@@ -2,8 +2,8 @@ En aquesta pràctica primer de tot he creat una carpeta anomenada **pi_3** i li 
 
 Per poder canviar el numero de cartes de la partida, s'havia d'aconseguir les dades de les opcions que s'havien entrat:
 > 	var json = localStorage.getItem("config") || '{"cards":2,"dificulty":"hard"}';
-> 		options_data = JSON.parse(json);
-> 		this.num_cards = options_data.cards;
+> 			options_data = JSON.parse(json);
+> 			this.num_cards = options_data.cards;
 
 
 Cada vegada que he acabat un apartat, he tancat les issues.
