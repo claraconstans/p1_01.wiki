@@ -15,4 +15,6 @@ Quan entrem dintre el joc ens trobem amb un menú que ens permet:
 
 ## Descripció de les parts més rellevants de la implementació
 
+`hola`
+
 ## Conclusions i problemes trobats
