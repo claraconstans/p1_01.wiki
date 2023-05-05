@@ -55,4 +55,6 @@ Després es crea la variable `partida` la qual guardarà totes les dades.
 
 Després aquesta partida es guarda a l'`arrayPartides` que tenim al localStorage.
 
+Ara al principi de la partida es mira si la partida que s'esta obrint es guardada o no, en el cas que ho sigui es guarda a la variable `partidaGuardada` i totes les variables de la partida s'actualitzen de les que tenim guardades en aquesta variable. Després es mostren les cartes controlant les que ja estaven completades i les que no en el moment que es va guardar. 
+
 ## Conclusions i problemes trobats
