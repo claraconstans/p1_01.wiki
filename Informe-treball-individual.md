@@ -5,7 +5,7 @@ El treball individual consisteix en implementar el joc Memory utilitzant VUE.js 
 El treball es troba a la carpeta anomenada **pi**.
 Quan entrem dintre el joc ens trobem amb un menú que ens permet:
 * Jugar: S'obre un altre menú que ens permet:
-	* Phaser Game Mode 1: Es juga un sol nivell amb les opcions triades a l'apartat d'"Opcions"
+	* Phaser Game Mode 1: Es juga un sol nivell amb les opcions triades a l'apartat d'**Opcions**
 i es juga el nivell.
 
 	* Phaser Game Mode 2
