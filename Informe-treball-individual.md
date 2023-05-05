@@ -33,9 +33,24 @@ A l'arxiu **menu_controller.js** he creat un nou Vue pel menú i he creat cada m
 			loadpage("./html/jugar.html");
 		}
 
-
 ### Implementar el joc en Phaser.io 
 
 ### Implementar un sistema de guardar i carregar partida
+Per guardar partides he creat un botó amb Phaser i quan es clica fa tot el procediment de guardar la partida.
+Aquest procediment comença per guardar la situació de les cartes (les que estan mostrades i les que no).
+Després es crea la variable `partida` la qual guardarà totes les dades.
+
+	let partida = {
+				scoreGuardat: this.score,
+				correctGuardat: this.correct,
+				playerGuardat: this.player,
+				numCartesGuardat: numCartes,
+				dificultatGuardat: dificultat,
+				tempsGuardat: temps,
+				puntsRestarGuardat: puntsRestar,
+				arraycardsGuardat: arraycards,
+				situacioCartesGuardat: situacioCartes,
+				mode: 1
+			};
 
 ## Conclusions i problemes trobats
