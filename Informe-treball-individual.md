@@ -14,7 +14,7 @@ Quan entrem dintre el joc ens trobem amb un menú que ens permet:
 * Sortir: Tornar al menú anterior de pràctiques.
 
 ## Descripció de les parts més rellevants de la implementació
+### Fer un menú principal en VUE.js
 
-`hola`
 
 ## Conclusions i problemes trobats
