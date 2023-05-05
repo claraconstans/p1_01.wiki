@@ -19,8 +19,8 @@ A l'arxiu **indeix.html** he canviat tots els botons:
 
 	<button class="button" v-on:click="jugar()">Jugar</button>
 
-i connectant amb Vue.js i l'arxiu corresponent **menu_controller.js**.
-A l'arxiu **menu_controller.js** he creat un nou Vue pel menú i he creat cada metode per entrar en les diferents opcions del menú
+I connectant amb Vue.js i l'arxiu corresponent **menu_controller.js**.
+A l'arxiu **menu_controller.js** he creat un nou Vue pel menú i he creat cada metode per entrar en les diferents opcions del menú.
 
 	start_game(){
 			sessionStorage.clear();
@@ -34,6 +34,29 @@ A l'arxiu **menu_controller.js** he creat un nou Vue pel menú i he creat cada m
 		}
 
 ### Implementar el joc en Phaser.io 
+Primer de tot es criden les opcions que s'han triat a la configuració i el nom del jugador, tot això es guarda en variables.
+
+	this.player = sessionStorage.getItem("username","unknown");
+	var json = localStorage.getItem("config") || '{"cards":2,"dificulty":"hard"}';
+	var options_data = JSON.parse(json);
+	numCartes = options_data.cards;
+	dificultat = options_data.dificulty;
+
+A partir de la dificultat s'estableix el temps que es veuràn les cartes en cas d'error i els punts que es resteran.
+			
+	if (dificultat == "easy"){
+		temps = 2000;
+		puntsRestar = 5;
+	}
+	else if (dificultat == "normal"){
+		temps = 1000;
+		puntsRestar = 10;
+	}
+	else{
+		temps = 500;
+		puntsRestar = 20;
+	}
+
 
 ### Implementar un sistema de guardar i carregar partida
 Per guardar partides he creat un botó amb Phaser i quan es clica fa tot el procediment de guardar la partida.
@@ -55,6 +78,6 @@ Després es crea la variable `partida` la qual guardarà totes les dades.
 
 Després aquesta partida es guarda a l'`arrayPartides` que tenim al localStorage.
 
-Ara al principi de la partida es mira si la partida que s'esta obrint es guardada o no, en el cas que ho sigui es guarda a la variable `partidaGuardada` i totes les variables de la partida s'actualitzen de les que tenim guardades en aquesta variable. Després es mostren les cartes controlant les que ja estaven completades i les que no en el moment que es va guardar. 
+Ara al principi de la partida es mira si la partida que s'està obrint és guardada o no, en el cas que ho sigui es guarda a la variable `partidaGuardada` i totes les variables de la partida s'actualitzen de les que tenim guardades en aquesta variable. Després es mostren les cartes controlant les que ja estaven completades i les que no en el moment que es va guardar. 
 
 ## Conclusions i problemes trobats
