@@ -18,6 +18,7 @@ Quan entrem dintre el joc ens trobem amb un menú que ens permet:
 A l'arxiu **indeix.html** he canviat tots els botons:
 
 	<button class="button" v-on:click="jugar()">Jugar</button>
+
 i connectant amb Vue.js i l'arxiu corresponent **menu_controller.js**
 ### Implementar el joc en Phaser.io 
 
