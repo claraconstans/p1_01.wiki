@@ -1,1 +1,5 @@
-e
+# Introducció
+El treball individual consisteix en implementar el joc Memory utilitzant VUE.js v2 per menús i Phaser.io v3 pel joc agafant com a base l’implementat a classe "06 Motor De Jocs".
+
+
+El treball es troba a la carpeta anomenada **pi**
