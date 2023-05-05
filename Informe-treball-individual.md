@@ -15,7 +15,8 @@ Quan entrem dintre el joc ens trobem amb un menú que ens permet:
 
 ## Descripció de les parts més rellevants de la implementació
 ### Fer un menú principal en VUE.js
-
+A l'arxiu **indeix.html** he canviat tots els botons:
+	<button class="button" v-on:click="jugar()">Jugar</button>
 ### Implementar el joc en Phaser.io 
 
 ### Implementar un sistema de guardar i carregar partida
