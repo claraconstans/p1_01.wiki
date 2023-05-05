@@ -57,6 +57,27 @@ A partir de la dificultat s'estableix el temps que es veuràn les cartes en cas 
 		puntsRestar = 20;
 	}
 
+Un cop ja se sap com ha de ser la partida es crea la baralla de cartes aleatoriament i es mostra per pantalla del revés.
+A partir d'aquí es segueix la implementació que es va fer a classe, però restant els putns que s'han establert. Si es fa un error es guarden les cartes que estan girades i es mostren durant el temps que també s'havia establert al principi.
+
+	var error = [];
+	let aux = 0;
+
+	for(let i = 0; i < numCartes*2; i++){
+		for (let c = 0; c < numCartes; c++){
+			for (let f = 0; f < 2; f++){
+				let imatge = this.add.image(this.cameras.main.centerX+125*c-96*numCartes/2, this.cameras.main.centerY-128*numCartes/2+150*f, arraycards[aux]);
+				error.push(imatge);
+				aux++;
+			}
+		}
+	}
+
+	setTimeout(() =>{
+		for (let i = 0; i < numCartes*2; i++){
+			error[i].destroy();
+		}
+	},temps);
 
 ### Implementar un sistema de guardar i carregar partida
 Per guardar partides he creat un botó amb Phaser i quan es clica fa tot el procediment de guardar la partida.
