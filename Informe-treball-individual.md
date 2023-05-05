@@ -41,16 +41,16 @@ Aquest procediment comença per guardar la situació de les cartes (les que esta
 Després es crea la variable `partida` la qual guardarà totes les dades.
 
 	let partida = {
-				scoreGuardat: this.score,
-				correctGuardat: this.correct,
-				playerGuardat: this.player,
-				numCartesGuardat: numCartes,
-				dificultatGuardat: dificultat,
-				tempsGuardat: temps,
-				puntsRestarGuardat: puntsRestar,
-				arraycardsGuardat: arraycards,
-				situacioCartesGuardat: situacioCartes,
-				mode: 1
-			};
+		scoreGuardat: this.score,
+		correctGuardat: this.correct,
+		playerGuardat: this.player,
+		numCartesGuardat: numCartes,
+		dificultatGuardat: dificultat,
+		tempsGuardat: temps,
+		puntsRestarGuardat: puntsRestar,
+		arraycardsGuardat: arraycards,
+		situacioCartesGuardat: situacioCartes,
+		mode: 1
+	};
 
 ## Conclusions i problemes trobats
