@@ -3,3 +3,7 @@ El treball individual consisteix en implementar el joc Memory utilitzant VUE.js 
 
 ## Descripció del disseny del joc
 El treball es troba a la carpeta anomenada **pi**
+
+## Descripció de les parts més rellevants de la implementació
+
+## Conclusions i problemes trobats
