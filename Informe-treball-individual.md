@@ -53,4 +53,6 @@ Després es crea la variable `partida` la qual guardarà totes les dades.
 		mode: 1
 	};
 
+Després aquesta partida es guarda a l'`arrayPartides` que tenim al localStorage.
+
 ## Conclusions i problemes trobats
