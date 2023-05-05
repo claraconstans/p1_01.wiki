@@ -20,7 +20,7 @@ A l'arxiu **indeix.html** he canviat tots els botons:
 	<button class="button" v-on:click="jugar()">Jugar</button>
 
 I connectant amb Vue.js i l'arxiu corresponent **menu_controller.js**.
-A l'arxiu **menu_controller.js** he creat un nou Vue pel menú i he creat cada metode per entrar en les diferents opcions del menú.
+A l'arxiu **menu_controller.js** he creat un nou Vue pel menú i he creat cada mètode per entrar en les diferents opcions del menú.
 
 	start_game(){
 			sessionStorage.clear();
@@ -42,7 +42,7 @@ Primer de tot es criden les opcions que s'han triat a la configuració i el nom 
 	numCartes = options_data.cards;
 	dificultat = options_data.dificulty;
 
-A partir de la dificultat s'estableix el temps que es veuràn les cartes en cas d'error i els punts que es resteran.
+A partir de la dificultat s'estableix el temps que es veuran les cartes en cas d'error i els punts que es restaran.
 			
 	if (dificultat == "easy"){
 		temps = 2000;
@@ -57,8 +57,8 @@ A partir de la dificultat s'estableix el temps que es veuràn les cartes en cas 
 		puntsRestar = 20;
 	}
 
-Un cop ja se sap com ha de ser la partida es crea la baralla de cartes aleatoriament i es mostra per pantalla del revés.
-A partir d'aquí es segueix la implementació que es va fer a classe, però restant els putns que s'han establert. Si es fa un error es guarden les cartes que estan girades i es mostren durant el temps que també s'havia establert al principi.
+Un cop ja se sap com ha de ser la partida es crea la baralla de cartes aleatòriament i es mostra per pantalla del revés.
+A partir d'aquí se segueix la implementació que es va fer a classe, però restant els punts que s'han establert. Si es comet un error, es guarden les cartes que estan girades i es mostren durant el temps que també s'havia establert al principi.
 
 	var error = [];
 	let aux = 0;
@@ -79,7 +79,7 @@ A partir d'aquí es segueix la implementació que es va fer a classe, però rest
 		}
 	},temps);
 
-En el cas del mode 2 tot això es manté igual, la diferència esta quan es completa el nivell. En aquest moment, es restableix l'`score` i el `correct`, s'augmenta la dificultat la qual primer augmenta les cartes (fins a un limit de 6) i després s'augmenta el temps i els punts que es resten. Tota aquesta nova configuració s'actualitza i es reincia l'escena.
+En el cas del mode 2 tot això es manté igual, la diferència està quan es completa el nivell. En aquest moment, es restableix l'`score` i el `correct`, s'augmenta la dificultat la qual primer augmenta les cartes (fins a un límit de 6) i després s'augmenta el temps i els punts que es resten. Tota aquesta nova configuració s'actualitza i es reinicia l'escena.
 
 	if (this.correct >= numCartes){
         	this.score=100;
@@ -122,3 +122,4 @@ Després aquesta partida es guarda a l'`arrayPartides` que tenim al localStorage
 Ara al principi de la partida es mira si la partida que s'està obrint és guardada o no, en el cas que ho sigui es guarda a la variable `partidaGuardada` i totes les variables de la partida s'actualitzen de les que tenim guardades en aquesta variable. Després es mostren les cartes controlant les que ja estaven completades i les que no en el moment que es va guardar. 
 
 ## Conclusions i problemes trobats
+El funcionament del joc és l'esperat, però he tingut problemes per saber com centrar les cartes i el botó a Phaser i no ha quedat com m'hagués agradat. Per altre costat, quan es guarden les partides del mode 2, es tornen a obrir i es volen tornar a guardar surt la partida duplicada i no en el mateix lloc.
