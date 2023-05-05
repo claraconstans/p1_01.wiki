@@ -16,5 +16,8 @@ Quan entrem dintre el joc ens trobem amb un menú que ens permet:
 ## Descripció de les parts més rellevants de la implementació
 ### Fer un menú principal en VUE.js
 
+### Implementar el joc en Phaser.io 
+
+### Implementar un sistema de guardar i carregar partida
 
 ## Conclusions i problemes trobats
