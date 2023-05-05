@@ -79,6 +79,26 @@ A partir d'aquí es segueix la implementació que es va fer a classe, però rest
 		}
 	},temps);
 
+En el cas del mode 2 tot això es manté igual, la diferència esta quan es completa el nivell. En aquest moment, es restableix l'`score` i el `correct`, s'augmenta la dificultat la qual primer augmenta les cartes (fins a un limit de 6) i després s'augmenta el temps i els punts que es resten. Tota aquesta nova configuració s'actualitza i es reincia l'escena.
+
+	if (this.correct >= numCartes){
+        	this.score=100;
+                this.correct = 0;
+                if (numCartes<6) numCartes++;
+                if (dificultat=="easy"){
+                	dificultat = "normal";
+        	}
+                else if (dificultat == "normal"){
+                	dificultat = "hard";
+                }
+                puntsRestar +=10;
+                options_data.cards = numCartes;
+		options_data.dificulty = dificultat;
+		options_data.puntsPerd = puntsRestar;	
+		sessionStorage.setItem("config", JSON.stringify(options_data));
+		this.scene.restart();
+	}
+
 ### Implementar un sistema de guardar i carregar partida
 Per guardar partides he creat un botó amb Phaser i quan es clica fa tot el procediment de guardar la partida.
 Aquest procediment comença per guardar la situació de les cartes (les que estan mostrades i les que no).
