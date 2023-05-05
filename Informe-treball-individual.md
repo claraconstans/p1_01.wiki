@@ -19,7 +19,21 @@ A l'arxiu **indeix.html** he canviat tots els botons:
 
 	<button class="button" v-on:click="jugar()">Jugar</button>
 
-i connectant amb Vue.js i l'arxiu corresponent **menu_controller.js**
+i connectant amb Vue.js i l'arxiu corresponent **menu_controller.js**.
+A l'arxiu **menu_controller.js** he creat un nou Vue pel menú i he creat cada metode per entrar en les diferents opcions del menú
+
+	start_game(){
+			sessionStorage.clear();
+			name = prompt("User name");
+			sessionStorage.setItem("username", name);
+			loadpage("./html/game.html");
+		}
+
+	jugar(){
+			loadpage("./html/jugar.html");
+		}
+
+
 ### Implementar el joc en Phaser.io 
 
 ### Implementar un sistema de guardar i carregar partida
