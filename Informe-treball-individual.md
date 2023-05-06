@@ -16,7 +16,7 @@ Quan entrem dintre el joc ens trobem amb un menú que ens permet:
 ## Descripció de les parts més rellevants de la implementació
 ### Fer un menú principal en VUE.js
 A l'arxiu **indeix.html** he canviat tots els botons:
-
+	hola
 	<button class="button" v-on:click="jugar()">Jugar</button>
 
 I connectant amb Vue.js i l'arxiu corresponent **menu_controller.js**.
