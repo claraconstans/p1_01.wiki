@@ -15,7 +15,7 @@ Quan entrem dintre el joc ens trobem amb un menú que ens permet:
 
 ## Descripció de les parts més rellevants de la implementació
 ### Fer un menú principal en VUE.js
-A l'arxiu **indeix.html** he canviat tots els botons:
+A l'arxiu **index.html** he canviat tots els botons:
 
 	<button class="button" v-on:click="jugar()">Jugar</button>
 
